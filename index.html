@@ -4,13 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RAMDOOT INFOTECH | Technology • AI • Education • Business • Global Collaboration</title>
-  <meta name="description" content="Ramdoot Infotech — Empowering Businesses. Transforming Lives. AI Solutions, Custom Software & Web Development, IT Courses, Business Consulting & Global Collaboration across India, USA, UK & Australia.">
-  <meta name="keywords" content="Ramdoot Infotech, AI Solutions, Software Development, .NET Core, React, Flutter, IT Courses, Business Consulting, Motivational Speaker, Global IT Collaboration, NGO Website">
+  <meta name="description" content="Ramdoot Infotech — કઠિનમાં કઠિન કાર્ય, અમારી જવાબદારી. AI Solutions, Custom Software & Web Development, IT Courses, Business Consulting & Global Collaboration.">
+  <meta name="keywords" content="Ramdoot Infotech, AI Solutions, Software Development, .NET Core, React, Flutter, IT Courses, Business Consulting, Global IT Collaboration">
   <meta name="author" content="Ramdoot Infotech">
   <meta name="theme-color" content="#062666">
   <meta property="og:type" content="website">
   <meta property="og:title" content="RAMDOOT INFOTECH — Empowering Businesses. Transforming Lives.">
-  <meta property="og:description" content="Trust, Technology, Knowledge & Service. One platform for AI, Software Development, IT Education, Business Consulting & Global Partnerships.">
+  <meta property="og:description" content="કઠિનમાં કઠિન કાર્ય, અમારી જવાબદારી — Trust, Technology, Knowledge & Service.">
+  <meta property="og:url" content="https://ramdootinfotech.github.io/ramdoot/">
+  <meta property="og:image" content="https://ramdootinfotech.github.io/ramdoot/logo.png">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +37,7 @@
       --border-gold: rgba(212, 175, 55, 0.45);
       --shadow-sm: 0 4px 16px rgba(6, 38, 102, 0.06);
       --shadow-md: 0 12px 32px rgba(6, 38, 102, 0.1);
-      --shadow-lg: 0 24px 54px rgba(4, 23, 61, 0.18);
+      --shadow-lg: 0 24px 54px rgba(4, 23, 61, 0.22);
       --font-heading: 'Outfit', 'Noto Sans Gujarati', sans-serif;
       --font-body: 'Plus Jakarta Sans', 'Noto Sans Gujarati', sans-serif;
       --radius-md: 14px;
@@ -46,7 +48,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 84px;
+      scroll-padding-top: 92px;
       font-family: var(--font-body);
       color: var(--text-dark);
       background-color: var(--bg-light);
@@ -72,7 +74,7 @@
                   linear-gradient(135deg, var(--navy-deep) 0%, var(--royal-blue) 100%);
       color: #FFFFFF;
     }
-    .section-header { text-align: center; max-width: 840px; margin: 0 auto 50px; }
+    .section-header { text-align: center; max-width: 860px; margin: 0 auto 50px; }
     .badge-pill {
       display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 999px;
       font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
@@ -104,18 +106,23 @@
     .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(37, 211, 102, 0.42); }
     .btn-sm { padding: 9px 16px; font-size: 0.85rem; }
 
-    /* Header */
+    /* Header — Bigger HD Logo */
     .header {
-      position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(14px); border-bottom: 2px solid rgba(212, 175, 55, 0.35);
-      box-shadow: 0 4px 20px rgba(6, 38, 102, 0.06);
+      position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(14px); border-bottom: 2px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 4px 22px rgba(6, 38, 102, 0.08);
     }
-    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 12px; }
-    .logo-wrap { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
-    .logo-svg { width: 46px; height: 46px; flex-shrink: 0; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 86px; gap: 14px; }
+    .logo-wrap { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .logo-hd-header {
+      height: 62px; width: auto; max-width: 120px; object-fit: contain;
+      border-radius: 10px; border: 1.5px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 4px 12px rgba(6, 38, 102, 0.14);
+      background: #FFFFFF;
+    }
     .logo-text { display: flex; flex-direction: column; }
-    .logo-title { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 900; color: var(--royal-blue); letter-spacing: 0.03em; line-height: 1.05; }
-    .logo-sub { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.24em; color: var(--saffron); text-transform: uppercase; }
+    .logo-title { font-family: var(--font-heading); font-size: 1.45rem; font-weight: 900; color: var(--royal-blue); letter-spacing: 0.03em; line-height: 1.05; }
+    .logo-sub { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.24em; color: var(--saffron); text-transform: uppercase; margin-top: 2px; }
     .nav-menu { display: flex; align-items: center; gap: 4px; }
     .nav-list { display: flex; align-items: center; gap: 2px; }
     .nav-item a { padding: 8px 10px; border-radius: 8px; display: flex; flex-direction: column; align-items: center; line-height: 1.2; font-weight: 600; color: var(--text-dark); }
@@ -128,41 +135,54 @@
       align-items: center; justify-content: center; color: var(--royal-blue); background: var(--bg-tint);
     }
 
-    /* Hero */
+    /* Hero Section */
     .hero {
-      position: relative; padding: 70px 0 54px;
+      position: relative; padding: 66px 0 54px;
       background: radial-gradient(circle at 82% 22%, rgba(30, 136, 229, 0.35) 0%, transparent 45%),
                   radial-gradient(circle at 18% 75%, rgba(242, 107, 29, 0.28) 0%, transparent 45%),
                   linear-gradient(135deg, #031333 0%, #062666 55%, #0B3B8C 100%);
       color: #FFFFFF; overflow: hidden;
     }
     .hero::after { content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--saffron), var(--royal-gold), var(--sky-accent)); }
-    .hero-grid { display: grid; grid-template-columns: 1.18fr 0.82fr; gap: 40px; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center; }
     .hero-motto {
-      display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px; border-radius: 999px;
-      background: rgba(255, 255, 255, 0.1); border: 1px solid var(--border-gold); color: var(--gold-soft);
-      font-size: 0.86rem; font-weight: 600; margin-bottom: 18px;
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px;
+      background: rgba(242, 107, 29, 0.18); border: 1px solid var(--royal-gold); color: var(--gold-soft);
+      font-size: 0.9rem; font-weight: 700; margin-bottom: 16px;
     }
-    .hero-title { font-family: var(--font-heading); font-size: clamp(2.15rem, 4.5vw, 3.7rem); font-weight: 900; line-height: 1.13; margin-bottom: 16px; }
-    .hero-tagline-bar {
-      display: inline-block; background: linear-gradient(90deg, rgba(242, 107, 29, 0.22), rgba(212, 175, 55, 0.18));
-      border-left: 4px solid var(--saffron); padding: 10px 18px; border-radius: 0 10px 10px 0;
-      font-weight: 700; font-size: 0.96rem; color: #FFFFFF; margin-bottom: 18px;
+    .hero-title { font-family: var(--font-heading); font-size: clamp(2.1rem, 4.3vw, 3.55rem); font-weight: 900; line-height: 1.13; margin-bottom: 14px; }
+    .hero-slogan-highlight {
+      background: linear-gradient(90deg, rgba(242, 107, 29, 0.26), rgba(212, 175, 55, 0.16));
+      border-left: 4px solid var(--saffron); padding: 12px 18px; border-radius: 0 12px 12px 0;
+      margin-bottom: 16px;
     }
-    .hero-gu-text { font-size: clamp(1rem, 1.6vw, 1.15rem); color: #E2E8F0; margin-bottom: 26px; line-height: 1.8; }
-    .hero-cta-group { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-    .hero-card {
-      background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); border: 1px solid rgba(212, 175, 55, 0.45);
-      border-radius: var(--radius-lg); padding: 30px 24px; text-align: center; box-shadow: var(--shadow-lg);
-    }
-    .hero-emblem-large { width: 140px; height: 140px; margin: 0 auto 14px; }
-    .hero-card h2 { font-family: var(--font-heading); font-size: 1.7rem; font-weight: 900; letter-spacing: 0.04em; color: #FFFFFF; }
-    .hero-card .sub-infotech { color: var(--saffron-light); font-weight: 800; letter-spacing: 0.28em; font-size: 0.84rem; margin-bottom: 12px; }
-    .values-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
-    .value-tag { font-size: 0.78rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.22); color: #FFF7ED; }
+    .hero-slogan-highlight .main-quote { font-size: 1.08rem; font-weight: 800; color: var(--gold-soft); display: block; }
+    .hero-slogan-highlight .sub-quote { font-size: 0.88rem; color: #F8FAFC; opacity: 0.95; }
+    .hero-gu-text { font-size: clamp(0.98rem, 1.5vw, 1.1rem); color: #E2E8F0; margin-bottom: 24px; line-height: 1.8; }
+    .hero-cta-group { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
 
+    /* Hero Right HD Poster Showcase Card */
+    .hero-card {
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.12) 0%, rgba(4, 23, 61, 0.85) 100%);
+      backdrop-filter: blur(16px); border: 2px solid var(--royal-gold);
+      border-radius: var(--radius-lg); padding: 18px; text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), 0 0 35px rgba(212, 175, 55, 0.22);
+      transition: var(--transition);
+    }
+    .hero-card:hover { transform: translateY(-4px); box-shadow: 0 28px 65px rgba(0, 0, 0, 0.5), 0 0 45px rgba(242, 107, 29, 0.3); }
+    .hero-poster-img {
+      width: 100%; height: auto; max-height: 360px; object-fit: cover;
+      border-radius: 14px; border: 1.5px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      margin-bottom: 14px; display: block;
+    }
+    .hero-card-caption { font-size: 0.94rem; font-weight: 700; color: var(--gold-soft); margin-bottom: 10px; }
+    .values-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .value-tag { font-size: 0.78rem; font-weight: 700; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(212, 175, 55, 0.45); color: #FFF7ED; }
+
+    /* 9 Core Pillars Strip */
     .pillars-strip {
-      margin-top: 42px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, 0.16);
+      margin-top: 40px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, 0.16);
       display: grid; grid-template-columns: repeat(9, 1fr); gap: 10px;
     }
     .pillar-box {
@@ -172,6 +192,25 @@
     .pillar-box:hover { transform: translateY(-4px); border-bottom-color: var(--saffron); }
     .pillar-box svg { width: 26px; height: 26px; margin: 0 auto 6px; color: var(--saffron); }
     .pillar-box span { display: block; font-size: 0.72rem; font-weight: 800; line-height: 1.25; color: var(--royal-blue); }
+
+    /* Hanumanji Inspiration & Business Slogans Section */
+    .hanuman-banner {
+      background: linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 50%, #EEF4FC 100%);
+      border: 1.5px solid rgba(242, 107, 29, 0.25);
+      border-radius: var(--radius-lg); padding: 36px 30px; margin-bottom: 42px;
+      box-shadow: var(--shadow-md);
+    }
+    .hanuman-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 24px;
+    }
+    .h-pillar-card {
+      background: #FFFFFF; border: 1px solid var(--border-light); border-top: 4px solid var(--saffron);
+      border-radius: var(--radius-md); padding: 20px 18px; box-shadow: var(--shadow-sm);
+    }
+    .h-pillar-card.blue-top { border-top-color: var(--royal-blue); }
+    .h-pillar-card h4 { font-family: var(--font-heading); color: var(--royal-blue); font-size: 1.08rem; margin-bottom: 6px; }
+    .h-pillar-card .slogan-tag { display: inline-block; font-size: 0.78rem; font-weight: 800; color: var(--saffron); margin-bottom: 8px; }
+    .h-pillar-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.65; }
 
     /* Vision & Why Us */
     .vision-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 36px; }
@@ -288,7 +327,7 @@
     @media (max-width: 1180px) {
       .hamburger { display: inline-flex; }
       .nav-menu {
-        position: fixed; top: 76px; left: 0; right: 0; background: #FFFFFF; border-bottom: 2px solid var(--royal-gold);
+        position: fixed; top: 86px; left: 0; right: 0; background: #FFFFFF; border-bottom: 2px solid var(--royal-gold);
         padding: 20px; flex-direction: column; align-items: stretch; transform: translateY(-130%); opacity: 0; pointer-events: none; transition: var(--transition); box-shadow: var(--shadow-lg);
       }
       .nav-menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
@@ -298,15 +337,16 @@
     }
     @media (max-width: 960px) {
       .hero-grid, .vision-grid, .founder-layout, .enquiry-box, .roadmap-grid, .footer-grid { grid-template-columns: 1fr; }
-      .countries-grid, .join-grid { grid-template-columns: repeat(2, 1fr); }
+      .hanuman-grid, .countries-grid, .join-grid { grid-template-columns: repeat(2, 1fr); }
       .workflow-steps { grid-template-columns: 1fr; }
       .section { padding: 64px 0; }
     }
     @media (max-width: 600px) {
-      .countries-grid, .join-grid, .roles-grid, .form-grid, .services-grid, .portfolio-grid { grid-template-columns: 1fr; }
+      .hanuman-grid, .countries-grid, .join-grid, .roles-grid, .form-grid, .services-grid, .portfolio-grid { grid-template-columns: 1fr; }
       .pillars-strip { grid-template-columns: repeat(2, 1fr); }
       .hero-cta-group .btn { width: 100%; }
       .enquiry-box { padding: 22px 16px; }
+      .logo-hd-header { height: 52px; }
       .float-wa span { display: none; }
       .float-wa { padding: 14px; }
     }
@@ -314,11 +354,11 @@
 </head>
 <body>
 
-  <!-- HEADER -->
+  <!-- HEADER WITH LARGE HD LOGO -->
   <header class="header" id="top">
     <div class="container nav-bar">
       <a href="#home" class="logo-wrap" aria-label="Ramdoot Infotech Home">
-        <img src="logo.png" alt="Ramdoot Infotech Logo" class="logo-svg" style="object-fit: contain; border-radius: 8px;">
+        <img src="logo.png" alt="Ramdoot Infotech Official Logo" class="logo-hd-header">
         <div class="logo-text">
           <span class="logo-title">RAMDOOT</span>
           <span class="logo-sub">INFOTECH</span>
@@ -334,7 +374,7 @@
       <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
         <ul class="nav-list">
           <li class="nav-item"><a href="#home"><span class="en">Home</span><span class="gu">હોમ</span></a></li>
-          <li class="nav-item"><a href="#about"><span class="en">Vision & About</span><span class="gu">વિચારધારા</span></a></li>
+          <li class="nav-item"><a href="#about"><span class="en">Vision & Spirit</span><span class="gu">વિચારધારા</span></a></li>
           <li class="nav-item"><a href="#services"><span class="en">10 Services</span><span class="gu">સેવાઓ</span></a></li>
           <li class="nav-item"><a href="#founder"><span class="en">Speaker & Coach</span><span class="gu">માર્ગદર્શન</span></a></li>
           <li class="nav-item"><a href="#global"><span class="en">Global</span><span class="gu">આંતરરાષ્ટ્રીય</span></a></li>
@@ -359,11 +399,12 @@
             <h1 class="hero-title">
               Empowering Businesses. <span class="highlight-gold">Transforming Lives.</span>
             </h1>
-            <div class="hero-tagline-bar">
-              Technology | Artificial Intelligence | Education | Business | Global Collaboration
+            <div class="hero-slogan-highlight">
+              <span class="main-quote">“કઠિનમાં કઠિન કાર્ય, અમારી જવાબદારી — હું કરીશ પ્રભુ!”</span>
+              <span class="sub-quote">Technology | Artificial Intelligence | Education | Business | Global Collaboration</span>
             </div>
             <p class="hero-gu-text">
-              હનુમાનજીની નિષ્ઠા, સમર્પણ, બુદ્ધિ અને કાર્યપ્રતિબદ્ધતાથી પ્રેરિત — કોઈ વ્યક્તિને Website કે Software બનાવડાવવું હોય, AI શીખવું હોય, બિઝનેસને Digital કરવો હોય કે વિદેશમાં IT Career બનાવવી હોય — <strong>એક જ પ્લેટફોર્મ પર સંપૂર્ણ માર્ગદર્શન અને સર્વિસ.</strong>
+              શ્રી હનુમાનજીની નિષ્ઠા, અતુલિત બુદ્ધિ અને સમર્પણથી પ્રેરિત — કોઈ વ્યક્તિને Website કે Software બનાવડાવવું હોય, AI શીખવું હોય, બિઝનેસને Digital કરવો હોય કે વિદેશમાં IT Career બનાવવી હોય — <strong>એક જ પ્લેટફોર્મ પર સંપૂર્ણ માર્ગદર્શન અને સર્વિસ.</strong>
             </p>
             <div class="hero-cta-group">
               <a href="#services" class="btn btn-primary">Explore 10 Services</a>
@@ -374,16 +415,15 @@
             </div>
           </div>
 
+          <!-- RIGHT HD LOGO POSTER CARD (FIXED WITH logo.png) -->
           <div class="hero-card reveal">
-            <img src="banner.png" alt="Ramdoot Infotech Corporate Poster" style="width: 100%; border-radius: 14px; margin-bottom: 16px; border: 2px solid #D4AF37;">
-            <h2>RAMDOOT</h2>
-            <div class="sub-infotech">I N F O T E C H</div>
-            <p style="font-size: 0.92rem; color: #E2E8F0;">“Beyond Technology. Building Futures.”</p>
+            <img src="logo.png" alt="Ramdoot Infotech HD Corporate Poster" class="hero-poster-img">
+            <div class="hero-card-caption">“Beyond Technology. Building Futures.”</div>
             <div class="values-row">
-              <span class="value-tag">Trust • વિશ્વાસ</span>
-              <span class="value-tag">Innovation • નવીનતા</span>
-              <span class="value-tag">Knowledge • જ્ઞાન</span>
-              <span class="value-tag">Service • સેવા</span>
+              <span class="value-tag">નિષ્ઠા • Devotion</span>
+              <span class="value-tag">બુદ્ધિ • Intelligence</span>
+              <span class="value-tag">સાહસ • Courage</span>
+              <span class="value-tag">સેવા • Service</span>
             </div>
           </div>
         </div>
@@ -430,17 +470,55 @@
       </div>
     </section>
 
-    <!-- ABOUT & VISION -->
+    <!-- ABOUT, HANUMANJI INSPIRATION & BUSINESS SLOGANS -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-header reveal">
-          <div class="badge-pill">Who We Are • અમારી વિચારધારા</div>
+          <div class="badge-pill">The Spirit of Ramdoot • રામાયણ પ્રેરિત કાર્યશૈલી</div>
           <h2 class="section-title">
-            RAMDOOT INFOTECH — <span class="highlight-saffron">Your Technology, Growth & Future Partner</span>
+            કઠિનમાં કઠિન કાર્ય, <span class="highlight-saffron">અમારી જવાબદારી</span>
           </h2>
           <p class="section-desc">
-            Ramdoot Infotech એ માત્ર વેબસાઈટ બનાવતી કંપની નથી, પરંતુ એક એવી સંસ્થા છે જ્યાં <strong>Technology મળે Education ને, Education મળે Business ને અને Business મળે Global Opportunities ને.</strong>
+            રામાયણમાં જ્યારે પણ ભગવાન શ્રી રામે કોઈ અત્યંત કઠિન કાર્યની વાત કરી, ત્યારે શ્રી હનુમાનજીએ હંમેશા આગળ આવીને કહ્યું — <strong>“હું કરીશ પ્રભુ!”</strong> આ જ સમર્પણ, બુદ્ધિ અને કાર્યપ્રતિબદ્ધતા સાથે <strong>Ramdoot Infotech</strong> તમારા બિઝનેસના દરેક પડકારને ઉકેલે છે.
           </p>
+        </div>
+
+        <!-- 4 Ramayana-Inspired Business Pillars -->
+        <div class="hanuman-banner reveal">
+          <div style="text-align: center; max-width: 760px; margin: 0 auto;">
+            <h3 style="font-family: var(--font-heading); font-size: 1.55rem; color: var(--royal-blue); margin-bottom: 8px;">
+              શ્રી હનુમાનજીના ગુણો અને અમારો બિઝનેસ સંકલ્પ
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.96rem;">
+              “બુદ્ધિમતાં વરિષ્ઠમ્” — જ્યાં અતુલિત બળ (Technology) અને શ્રેષ્ઠ બુદ્ધિ (AI & Strategy) મળે છે, ત્યાં અશક્ય પણ શક્ય બને છે.
+            </p>
+          </div>
+
+          <div class="hanuman-grid">
+            <div class="h-pillar-card">
+              <span class="slogan-tag">“હું કરીશ પ્રભુ!” • Ownership</span>
+              <h4>કઠિન કાર્યની જવાબદારી</h4>
+              <p>તમારો પ્રોજેક્ટ જેટલો પણ જટિલ હોય — Custom ERP, AI Automation કે Cloud Migration — અમે પૂરી નિષ્ઠાથી જવાબદારી સ્વીકારીએ છીએ.</p>
+            </div>
+
+            <div class="h-pillar-card blue-top">
+              <span class="slogan-tag">સીતા માતાની શોધ • Precision</span>
+              <h4>ચોકસાઈ અને વ્યૂહરચના</h4>
+              <p>જેમ હનુમાનજીએ સમુદ્ર પાર કરીને અશક્ય લક્ષ્ય પૂર્ણ કર્યું, તેમ અમે યોગ્ય Planning અને Research વડે તમારા બિઝનેસને ગ્લોબલ માર્કેટ સુધી પહોંચાડીએ છીએ.</p>
+            </div>
+
+            <div class="h-pillar-card">
+              <span class="slogan-tag">સંજીવની જડીબુટ્ટી • Timely Action</span>
+              <h4>સમયસર સાચું સોલ્યુશન</h4>
+              <p>જ્યારે બિઝનેસને ડિજિટલ પરિવર્તન અને ઝડપી ગ્રોથની સૌથી વધુ જરૂર હોય, ત્યારે અમે સમયસર ‘સંજીવની’ જેવું અસરકારક ટેક્નોલોજી સોલ્યુશન આપીએ છીએ.</p>
+            </div>
+
+            <div class="h-pillar-card blue-top">
+              <span class="slogan-tag">મારુતિ નંદન • Strength & Wisdom</span>
+              <h4>બળ અને બુદ્ધિનો સંગમ</h4>
+              <p>આધુનિક AI, .NET, React અને Cybersecurity ની શક્તિ વડે અમે Startups અને Enterprises ને મજબૂત ડિજિટલ કવચ અને ગતિ આપીએ છીએ.</p>
+            </div>
+          </div>
         </div>
 
         <div class="vision-grid reveal">
@@ -453,8 +531,12 @@
             <p>To empower individuals, startups, businesses, and organizations through innovative technology, artificial intelligence, software solutions, practical education, and business consulting.</p>
           </div>
           <div class="vision-card gold-top">
-            <h3>Brand Core Values (મૂલ્યો)</h3>
-            <p><strong>Trust • Innovation • Knowledge • Excellence • Growth • Collaboration</strong> — શ્રી હનુમાનજીની નિષ્ઠા, સમર્પણ અને બુદ્ધિથી પ્રેરિત થઈને દરેક ક્લાયન્ટ અને વિદ્યાર્થીને સાચું પરિણામ આપવું.</p>
+            <h3>Business Slogans (અમારી ઓળખ)</h3>
+            <p>
+              • <strong>“Technology મળે Education ને, Education મળે Business ને.”</strong><br>
+              • <strong>“Trust • Innovation • Knowledge • Service.”</strong><br>
+              • <strong>“Your Vision, Our Dedication.”</strong>
+            </p>
           </div>
         </div>
 
@@ -494,7 +576,6 @@
         </div>
 
         <div class="services-grid">
-          <!-- 01 -->
           <article class="service-card reveal" data-cat="tech">
             <div class="service-num">01</div>
             <h3>AI & Artificial Intelligence Solutions</h3>
@@ -513,7 +594,6 @@
             </div>
           </article>
 
-          <!-- 02 -->
           <article class="service-card reveal" data-cat="tech">
             <div class="service-num">02</div>
             <h3>Software & Application Development</h3>
@@ -532,7 +612,6 @@
             </div>
           </article>
 
-          <!-- 03 -->
           <article class="service-card reveal" data-cat="tech">
             <div class="service-num">03</div>
             <h3>Website & Digital Presence</h3>
@@ -551,7 +630,6 @@
             </div>
           </article>
 
-          <!-- 04 -->
           <article class="service-card reveal" data-cat="edu">
             <div class="service-num">04</div>
             <h3>IT Education, Training & Courses</h3>
@@ -570,7 +648,6 @@
             </div>
           </article>
 
-          <!-- 05 -->
           <article class="service-card reveal" data-cat="biz">
             <div class="service-num">05</div>
             <h3>International IT Collaboration</h3>
@@ -589,7 +666,6 @@
             </div>
           </article>
 
-          <!-- 06 -->
           <article class="service-card reveal" data-cat="biz">
             <div class="service-num">06</div>
             <h3>Business Consulting & Coaching</h3>
@@ -608,7 +684,6 @@
             </div>
           </article>
 
-          <!-- 07 -->
           <article class="service-card reveal" data-cat="biz">
             <div class="service-num">07</div>
             <h3>Digital Marketing & Branding</h3>
@@ -627,7 +702,6 @@
             </div>
           </article>
 
-          <!-- 08 -->
           <article class="service-card reveal" data-cat="cloud">
             <div class="service-num">08</div>
             <h3>Cloud, DevOps & Cybersecurity</h3>
@@ -646,7 +720,6 @@
             </div>
           </article>
 
-          <!-- 09 -->
           <article class="service-card reveal" data-cat="edu">
             <div class="service-num">09</div>
             <h3>Career Development & Mentorship</h3>
@@ -665,7 +738,6 @@
             </div>
           </article>
 
-          <!-- 10 -->
           <article class="service-card reveal" data-cat="cloud">
             <div class="service-num">10</div>
             <h3>NGO, Trust & Social Organization Solutions</h3>
@@ -959,7 +1031,7 @@
             </p>
             <div style="background: var(--bg-tint); border-left: 4px solid var(--royal-blue); padding: 14px 16px; border-radius: 0 10px 10px 0; font-size: 0.88rem; color: var(--text-dark);">
               <strong>Direct Contact Info:</strong><br>
-              📧 Email: <span id="displayEmail">info@ramdootinfotech.com</span><br>
+              📧 Email: <span id="displayEmail">ramdootinfotech@gmail.com</span><br>
               🌍 Regions: India • USA • UK • Australia
             </div>
           </div>
@@ -988,7 +1060,7 @@
               </div>
               <div class="form-group">
                 <label for="userCountry">Country / City (દેશ / શહેર) *</label>
-                <input type="text" id="userCountry" class="form-input" placeholder="દા.ત. Ahmedabad, India / USA / UK" required>
+                <input type="text" id="userCountry" class="form-input" placeholder="દા.ત. Gandhinagar, India / USA / UK" required>
               </div>
               <div class="form-group full">
                 <label for="userDetails">Project, Course, Skill અથવા Message ની વિગત *</label>
@@ -1077,14 +1149,17 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 900; color: #FFFFFF; margin-bottom: 6px;">
-            RAMDOOT <span style="color: var(--saffron-light);">INFOTECH</span>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 10px;">
+            <img src="logo.png" alt="Ramdoot Infotech Logo" style="height: 46px; width: auto; border-radius: 8px; border: 1px solid #D4AF37;">
+            <div style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 900; color: #FFFFFF;">
+              RAMDOOT <span style="color: var(--saffron-light);">INFOTECH</span>
+            </div>
           </div>
-          <p style="color: var(--gold-soft); font-weight: 700; font-size: 0.9rem; margin-bottom: 10px;">
-            Trust • Technology • Knowledge • Service
+          <p style="color: var(--gold-soft); font-weight: 700; font-size: 0.92rem; margin-bottom: 8px;">
+            “કઠિનમાં કઠિન કાર્ય, અમારી જવાબદારી — હું કરીશ પ્રભુ!”
           </p>
           <p style="font-size: 0.88rem; line-height: 1.7;">
-            Empowering Businesses. Transforming Lives. India, USA, UK, Australia અને વિશ્વભરમાં AI, Software Development, IT Education અને Business Consulting.
+            Trust • Technology • Knowledge • Service. India, USA, UK, Australia અને વિશ્વભરમાં AI, Software Development, IT Education અને Business Consulting.
           </p>
         </div>
 
@@ -1114,7 +1189,7 @@
           <h4>Connect With Us</h4>
           <ul class="footer-links">
             <li><strong>Phone:</strong> <span id="footerPhone">+91 00000 00000</span></li>
-            <li><strong>Email:</strong> <span id="footerEmail">info@ramdootinfotech.com</span></li>
+            <li><strong>Email:</strong> <span id="footerEmail">ramdootinfotech@gmail.com</span></li>
             <li><strong>Presence:</strong> India • USA • UK • Australia</li>
             <li style="margin-top: 10px;">
               <a href="#" id="footerInsta" target="_blank" rel="noopener noreferrer">Instagram</a> •
@@ -1127,7 +1202,7 @@
 
       <div class="footer-bottom">
         <div>© <span id="yearSpan"></span> <strong>RAMDOOT INFOTECH</strong>. All Rights Reserved.</div>
-        <div>Empowering People. Transforming Businesses.</div>
+        <div>Empowering Businesses. Transforming Lives.</div>
       </div>
     </div>
   </footer>
@@ -1146,7 +1221,7 @@
     const COMPANY_CONFIG = {
       whatsappNumber: "910000000000", // અહીં 91 સાથે તમારો 10 અંકનો નંબર મૂકો (દા.ત. "919876543210")
       phoneDisplay: "+91 00000 00000",
-      email: "info@ramdootinfotech.com",
+      email: "ramdootinfotech@gmail.com",
       instagram: "https://instagram.com/",
       linkedin: "https://linkedin.com/",
       youtube: "https://youtube.com/"
